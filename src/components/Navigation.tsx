@@ -1,11 +1,11 @@
-import Avatar from "./Avatar.jsx";
+import Avatar from "./Avatar.tsx";
 
 const Navigation = () => {
     return (
         <div className={'nav'}>
-           <Avatar size={'small'}/>
+            <Avatar size={'small'}/>
         </div>
-    )
-}
+    );
+};
 
 export default Navigation;

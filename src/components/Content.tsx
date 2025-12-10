@@ -1,9 +1,9 @@
 const Content = () => {
     return (
         <div className={'content'}>
-            Main content here
+           Main Content here
         </div>
-    )
-}
+    );
+};
 
 export default Content;
